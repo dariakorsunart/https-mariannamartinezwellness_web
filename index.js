@@ -1,4 +1,4 @@
-const RESUME_BOOKING_DATE = new Date('2026-10-01T00:00:00');
+const RESUME_BOOKING_DATE = new Date('2027-07-01T00:00:00');
 
 document.addEventListener('DOMContentLoaded', () => {
   // Select all elements with the class 'buttonGoToBook'
